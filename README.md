@@ -5,3 +5,5 @@ This is a Java tool that I am making to create personalized playlists for BTS. I
 
 
 TO RUN THE CURRENT CODE: 
+javac *.java
+java Main
